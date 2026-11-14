@@ -1,0 +1,9 @@
+# Build
+.svelte-kit/
+build/
+
+# Configuration
+config.hjson
+
+# Dependencies
+node_modules/

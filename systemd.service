@@ -1,0 +1,12 @@
+[Unit]
+Description=bans.banablock.net
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/bans.banablock.net
+Environment="PORT=1234"
+ExecStart=/root/.bun/bin/bun start
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
