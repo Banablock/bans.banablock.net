@@ -53,15 +53,15 @@ SPDX-License-Identifier: AGPL-3.0-only
                 </Badge>
                 Mutes
                 <Badge variant="outline" class="bg-background px-3 py-1 text-xs font-normal">
-                    {data.bans.length}
+                    {data.mutes.length}
                 </Badge>
                 Kicks
                 <Badge variant="outline" class="bg-background px-3 py-1 text-xs font-normal">
-                    {data.bans.length}
+                    {data.kicks.length}
                 </Badge>
                 Warnings
                 <Badge variant="outline" class="bg-background px-3 py-1 text-xs font-normal">
-                    {data.bans.length}
+                    {data.warnings.length}
                 </Badge>
             </div>
         </Card.Content>
