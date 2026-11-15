@@ -127,7 +127,8 @@ SPDX-License-Identifier: AGPL-3.0-only
                     {#if data.discord.ok}
                         {@const res = data.discord.data}
                         <span class="text-xs text-muted-foreground">
-                            {res.approximate_presence_count ?? 0} currently online &middot; {res.approximate_member_count ?? 0} total members
+                            {res.approximate_presence_count ?? 0} currently online &middot;
+                            {res.approximate_member_count ?? 0} total members
                         </span>
                     {:else}
                         <span class="text-sm text-muted-foreground">Discord information unavailable.</span>
