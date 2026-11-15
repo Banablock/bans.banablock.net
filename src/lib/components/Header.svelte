@@ -8,16 +8,14 @@ SPDX-License-Identifier: AGPL-3.0-only
     import { goto } from "$app/navigation";
     import { asset } from "$app/paths";
     import { page } from "$app/state";
-    import {
-        ShieldBan,
-        MessageSquareOff,
-        TriangleAlert,
-        LogOut,
-        Search,
-        House,
-        // Store,
-        Scale
-    } from "@lucide/svelte";
+    import House from "@lucide/svelte/icons/house";
+    import LogOut from "@lucide/svelte/icons/log-out";
+    import MessageSquareOff from "@lucide/svelte/icons/message-square-off";
+    // import Store from "@lucide/svelte/icons/store";
+    import Scale from "@lucide/svelte/icons/scale";
+    import Search from "@lucide/svelte/icons/search";
+    import ShieldBan from "@lucide/svelte/icons/shield-ban";
+    import TriangleAlert from "@lucide/svelte/icons/triangle-alert";
 
     import { Badge } from "#lib/components/ui/badge/index.ts";
     import { Button } from "#lib/components/ui/button/index.ts";

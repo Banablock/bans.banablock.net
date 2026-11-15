@@ -5,7 +5,10 @@ SPDX-License-Identifier: AGPL-3.0-only
 
 <script lang="ts">
     import { APP_NAME, DISCORD_INVITE, SERVER_IP } from "$app/env/public";
-    import { Check, Copy, Link, SquareArrowUpRightExit } from "@lucide/svelte";
+    import Check from "@lucide/svelte/icons/check";
+    import Copy from "@lucide/svelte/icons/copy";
+    import Link from "@lucide/svelte/icons/link";
+    import SquareArrowUpRightExit from "@lucide/svelte/icons/square-arrow-up-right-exit";
 
     import { Badge } from "#lib/components/ui/badge/index.ts";
     import { Button } from "#lib/components/ui/button/index.ts";

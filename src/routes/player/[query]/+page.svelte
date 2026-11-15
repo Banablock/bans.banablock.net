@@ -4,7 +4,7 @@ SPDX-License-Identifier: AGPL-3.0-only
 -->
 
 <script lang="ts">
-    import { CircleCheck } from "@lucide/svelte";
+    import CircleCheck from "@lucide/svelte/icons/circle-check";
 
     import * as Avatar from "#lib/components/ui/avatar/index.ts";
     import { Badge } from "#lib/components/ui/badge/index.ts";
