@@ -44,8 +44,10 @@ export default defineConfig(({ mode }) => {
             }
         },
         clearScreen: false,
-        css: {
-            devSourcemap: isDev
+        dev: {
+            sourcemap: {
+                css: isDev
+            }
         },
         json: {
             stringify: true
