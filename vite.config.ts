@@ -7,28 +7,10 @@ import adapter from "@sveltejs/adapter-bun";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import tailwindcss from "@tailwindcss/vite";
-import { defineConfig, type PluginOption, type ServerOptions } from "vite";
+import { defineConfig, type ServerOptions } from "vite";
 import { ViteImageOptimizer } from "vite-plugin-image-optimizer";
 
-export default defineConfig(({ mode }) => {
-    const isDev = mode === "development";
-
-    const plugins: PluginOption[] = [
-        tailwindcss({
-            optimize: false
-        }),
-        sveltekit({
-            adapter: adapter({ precompress: true }),
-            compilerOptions: {
-                // Force runes mode for the project, except for libraries. Can be removed in svelte 6.
-                runes: ({ filename }) => (filename.split(/[/\\]/).includes("node_modules") ? undefined : true)
-            },
-            preprocess: vitePreprocess()
-        })
-    ];
-
-    if (!isDev) plugins.push(ViteImageOptimizer({ logStats: true }));
-
+export default defineConfig(() => {
     const serverOptions: ServerOptions = {
         host: "127.0.0.1",
         port: 3000,
@@ -36,23 +18,24 @@ export default defineConfig(({ mode }) => {
     };
 
     return {
-        build: {
-            rolldownOptions: {
-                checks: {
-                    bundlerTimings: false
-                }
-            }
-        },
         clearScreen: false,
         dev: {
             sourcemap: {
-                css: isDev
+                css: true
             }
         },
-        json: {
-            stringify: true
-        },
-        plugins,
+        plugins: [
+            tailwindcss(),
+            sveltekit({
+                adapter: adapter({ precompress: true }),
+                compilerOptions: {
+                    // Force runes mode for the project, except for libraries. Can be removed in svelte 6.
+                    runes: ({ filename }) => (filename.split(/[/\\]/).includes("node_modules") ? undefined : true)
+                },
+                preprocess: vitePreprocess()
+            }),
+            ViteImageOptimizer({ logStats: true })
+        ],
         preview: serverOptions,
         server: serverOptions
     };
