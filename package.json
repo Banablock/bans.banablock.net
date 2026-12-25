@@ -10,17 +10,16 @@
     "#lib/*": "./src/lib/*"
   },
   "scripts": {
-    "build": "bunx --bun vite build",
-    "check": "bun --bun svelte-kit sync && bun --bun svelte-check --tsconfig ./tsconfig.app.json",
-    "db:check": "bunx --bun drizzle-kit check",
-    "db:studio": "bunx --bun drizzle-kit studio",
-    "dev": "bunx --bun vite",
-    "fmt": "bun fmt",
+    "build": "vite build",
+    "check": "bun --bun svelte-kit sync && svelte-check --tsconfig tsconfig.app.json",
+    "db:check": "drizzle-kit check",
+    "db:studio": "drizzle-kit studio",
+    "dev": "vite",
     "fmt:ci": "bun fmt --check",
     "lint:ci": "bun lint --format=github --max-warnings=0",
     "lint:fix": "bun lint --fix",
     "prepare": "bun --bun svelte-kit sync || echo ''",
-    "preview": "bunx --bun vite preview",
+    "preview": "vite preview",
     "start": "bun build/index.js"
   },
   "dependencies": {

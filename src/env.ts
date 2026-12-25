@@ -36,7 +36,7 @@ export const variables = defineEnvVars({
         public: true
     },
     DATABASE_URL: {
-        description: "The MySQL database URL for authentication and data storage.",
+        description: "The MySQL database URL for data storage.",
         schema: z
             .string()
             .nonoptional()
