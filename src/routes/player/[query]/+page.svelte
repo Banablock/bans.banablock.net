@@ -85,7 +85,9 @@ SPDX-License-Identifier: AGPL-3.0-only
                     </Table.Header>
                     <Table.Body>
                         {#each punishments as entry}
-                            {@const expired = entry.type === "Kick" ? true : util.isExpired(entry.active, entry.until)}
+                            {const expired = $derived(
+                                entry.type === "Kick" ? true : util.isExpired(entry.active, entry.until)
+                            )}
 
                             <Table.Row>
                                 <Table.Cell class="whitespace-nowrap">

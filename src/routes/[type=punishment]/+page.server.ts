@@ -26,7 +26,7 @@ enum Punishment {
 
 export const load: PageServerLoad = async ({ params, url }) => {
     const type = params.type as Punishment;
-    const page = Math.max(1, Number(url.searchParams.get("page") || 1)) - 1;
+    const page = Math.max(1, Number(url.searchParams.get("page") ?? 1)) - 1;
 
     const tables = {
         [Punishment.Ban]: Ban,

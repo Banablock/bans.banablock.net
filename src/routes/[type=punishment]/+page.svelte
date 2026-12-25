@@ -65,8 +65,8 @@ SPDX-License-Identifier: AGPL-3.0-only
             </Table.Header>
             <Table.Body>
                 {#each data.entries as entry}
-                    {@const playerName = entry.history?.name}
-                    {@const expired = data.type === "kicks" ? true : util.isExpired(entry.active, entry.until)}
+                    {const playerName = $derived(entry.history?.name)}
+                    {const expired = $derived(data.type === "kicks" ? true : util.isExpired(entry.active, entry.until))}
 
                     <Table.Row>
                         <Table.Cell>

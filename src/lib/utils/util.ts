@@ -129,7 +129,7 @@ export const util = {
      * @param size The size of the avatar.
      */
     playerAvatar(uuid: string | null, size = 32): string {
-        const filteredUUID = uuid?.replace(/-/g, "") || "8667ba71b85a4004af54457a9734eed7";
+        const filteredUUID = uuid?.replace(/-/g, "") ?? "8667ba71b85a4004af54457a9734eed7";
         return `https://mc-heads.net/avatar/${filteredUUID}/${size}`;
     }
 };

@@ -58,7 +58,7 @@ SPDX-License-Identifier: AGPL-3.0-only
                 <span class="text-white">Bans</span>
             </a>
             {#each leftNavLinks as link}
-                {@const Icon = link.icon}
+                {const Icon = $derived(link.icon)}
                 <Button
                     href={link.href}
                     target="_blank"
@@ -73,8 +73,8 @@ SPDX-License-Identifier: AGPL-3.0-only
             {/each}
             <div class="flex-1"></div>
             {#each rightNavLinks as link}
-                {@const active = page.url.pathname === link.href}
-                {@const Icon = link.icon}
+                {const active = $derived(page.url.pathname === link.href)}
+                {const Icon = $derived(link.icon)}
                 <Button
                     href={link.href}
                     variant={active ? "secondary" : "ghost"}
