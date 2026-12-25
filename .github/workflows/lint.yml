@@ -11,7 +11,7 @@ on:
       - "**.svelte"
       - "**.toml"
       - "**.ts"
-      - "**.yml"
+      - "**.yaml"
   pull_request:
     paths: *paths
 jobs:

@@ -17,7 +17,8 @@ path = [
     "**/*.json",
     "**/*.lock",
     "**/*.md",
-    "**/*.yaml"
+    "**/*.yaml",
+    "**/*.toml"
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "none"
